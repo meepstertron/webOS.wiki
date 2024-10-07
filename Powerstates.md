@@ -1,0 +1,1 @@
+The API supports commands like /shutdown or /restart
